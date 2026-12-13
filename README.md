@@ -1,9 +1,10 @@
 
 $$\text{\color{#c7c7c5}✦}$$
-
+ <p align="center"><a href="https://github.com/clonefieswhatdoesntexists/">...It's the end of the world.</a></p> 
+ 
 <img width="300" height="500" alt="🪴" src="https://github.com/user-attachments/assets/bedf4c79-21b8-4350-990c-e54718a3bd83" align="right"/> 
 
- <p align="center"><a href="https://github.com/clonefieswhatdoesntexists/">...It's the end of the world.</a></p> 
+
  
 $$\text{\color{#c7c7c5}i never promised a soft fur,}$$
 $$\text{\color{#c7c7c5}i never showed a sharp teeth,}$$
